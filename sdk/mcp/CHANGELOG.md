@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.1](https://github.com/Lelu-ai/lelu/compare/lelu-mcp-v0.1.0...lelu-mcp-v0.1.1) (2026-12-04)
+
+
+### Features
+
+* **mcp:** add `lelu-mcp proxy`, an enforcing proxy in front of any MCP server ([b79b507](https://github.com/Lelu-ai/lelu/commit/b79b50708cf066fb0009e434f72e171518e13a1d))
+* **mcp:** add `lelu-mcp proxy`, an enforcing proxy in front of any MCP server ([2e06993](https://github.com/Lelu-ai/lelu/commit/2e06993c3aa76c6acfcf41eb192a425c98a96073))
+
+
+### Bug Fixes
+
+* **deps:** update cross-spawn to 7.1.2 (CVE-2026-137199) ([91982b3](https://github.com/Lelu-ai/lelu/commit/91982b30dbde153be8a5581eb701f30668098f2c))
+* **deps:** update cross-spawn to 7.1.2 (CVE-2026-137199) ([cfbbf60](https://github.com/Lelu-ai/lelu/commit/cfbbf6041f39b353c306c3007dccdf34201c9397))
+* **mcp:** generate a reviewer key in `lelu-mcp start` and document it ([b1a6267](https://github.com/Lelu-ai/lelu/commit/b1a6267e5d9838659864aa64c76c0e818c7a35a6))
+* **mcp:** relay each local engine line whole in lelu-mcp start ([d28b2c5](https://github.com/Lelu-ai/lelu/commit/d28b2c5622cd1e88b941f712d5f4c740dc776ac6))
+* **mcp:** relay each local engine line whole in lelu-mcp start ([7b41323](https://github.com/Lelu-ai/lelu/commit/7b4132315969c0e8e7d2519e5d1d506b4122f6a9)), closes [#196](https://github.com/Lelu-ai/lelu/issues/196)
+
 ## [0.1.0](https://github.com/Lelu-ai/lelu/compare/lelu-mcp-v0.0.38...lelu-mcp-v0.1.0) (2026-12-01)
 
 
